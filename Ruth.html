@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KJV Bible App | Genesis</title>
+  <style>
+    h1 {
+      color:white;
+      background-color:blue;
+      margin-top:0px;
+      height:50px;
+      width:100%;
+      text-align:center;
+      display:flex;
+      justify-content:center;
+      position:fixed;
+      align-items:center;
+      }
+    body {
+      margin:0;
+      background-color:rgb(1,2,50);
+      color:white;
+      }
+    main {
+      padding-top:50px;
+      }
+    #placeholder {
+      text-align:center;
+      font-weight:bold;
+      font-family:serif;
+      font-size:20px;
+      }
+    .chapters {
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:5px;
+    }
+    button {
+      background-color:rgb(1,2,50);
+      color:white;
+      font-family:fantasy;
+      border:1px solid rgb(1,2,50);
+      height:35px;
+    }
+    a {
+    text-decoration:none;
+      color:white;
+      font-weight:800;
+    }
+  </style>
+</head>
+<body>
+  <header><h1>RUTH</h1></header>
+  <main>
+    <p id="placeholder">Select a chapter</p>
+    <div class="chapters">
+      <button><a href="">1</a></button>
+      <button><a href="">2</a></button>
+      <button><a href="">3</a></button>
+      <button><a href="">4</a></button>
+    </div>
+  </main>
+</body>
+</html>
